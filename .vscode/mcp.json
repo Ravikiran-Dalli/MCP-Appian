@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "appian-mcp-server": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "APPIAN_TENANT": "your-tenant-name",
+        "APPIAN_API_KEY": "your-api-key-here"
+      }
+    }
+  }
+}
